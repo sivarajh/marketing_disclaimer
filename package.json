@@ -1,0 +1,12 @@
+{
+  "name": "disclaimer-app",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "install:all": "npm install --workspaces --include-workspace-root"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

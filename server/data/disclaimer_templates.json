@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "description": "Grounding templates for Claude disclaimer drafting. Not for direct client use without legal review.",
+  "templates": [
+    {
+      "product": "Cross-border payments",
+      "country": "US",
+      "sensitivity": "elevated",
+      "exampleText": "Cross-border payment services are provided in the United States by [Entity], a registered Money Services Business (MSB) with FinCEN. All transactions are subject to BSA/AML compliance procedures and may be subject to OFAC screening. Exchange rates and fees apply.",
+      "regulatoryRefs": ["Bank Secrecy Act (BSA) 31 U.S.C. § 5311", "FinCEN MSB Registration", "OFAC Sanctions Compliance Program"]
+    },
+    {
+      "product": "Cross-border payments",
+      "country": "EU",
+      "sensitivity": "standard",
+      "exampleText": "Payment services are provided within the European Economic Area by [Entity], authorised as a Payment Institution under PSD2 (Directive 2015/2366/EU). SEPA Credit Transfers are governed by EU Regulation No 260/2012. Currency conversion rates are indicative only.",
+      "regulatoryRefs": ["PSD2 Directive 2015/2366/EU", "EU Regulation No 260/2012 (SEPA)", "GDPR Art. 6 — lawful processing basis"]
+    },
+    {
+      "product": "Cross-border payments",
+      "country": "UK",
+      "sensitivity": "standard",
+      "exampleText": "Payment services in the United Kingdom are provided by [Entity], authorised by the Financial Conduct Authority (FCA) under the Payment Services Regulations 2017. This material is for information purposes only and does not constitute a financial promotion.",
+      "regulatoryRefs": ["Payment Services Regulations 2017 (SI 2017/752)", "FCA Authorisation", "UK GDPR"]
+    },
+    {
+      "product": "Cross-border payments",
+      "country": "Singapore",
+      "sensitivity": "elevated",
+      "exampleText": "Cross-border payment services in Singapore are provided by [Entity], holding a Major Payment Institution licence issued by the Monetary Authority of Singapore (MAS) under the Payment Services Act 2019. This material is provided for discussion purposes only.",
+      "regulatoryRefs": ["Payment Services Act 2019 (No. 2 of 2019)", "MAS Notice PSN01", "MAS AML/CFT Notice PSN02"]
+    },
+    {
+      "product": "Cross-border payments",
+      "country": "APAC",
+      "sensitivity": "requires_legal_review",
+      "exampleText": "Cross-border payment services across APAC markets are subject to differing licensing regimes. Availability of services may vary by jurisdiction. Local entity licensing, correspondent banking arrangements, and regulatory approvals may be required prior to service delivery. Legal review is required.",
+      "regulatoryRefs": ["MAS PSA 2019 (Singapore)", "HKMA SVF Licence (Hong Kong)", "RBI FEMA 1999 (India)", "AUSTRAC AML/CTF Act (Australia)"]
+    },
+    {
+      "product": "Cross-border payments",
+      "country": "Brazil",
+      "sensitivity": "requires_legal_review",
+      "exampleText": "Cross-border payment services in Brazil are subject to Banco Central do Brasil (BCB) regulations and foreign exchange controls under Lei 4.595/1964. Services may require prior regulatory authorisation. This material is subject to mandatory legal review before client presentation.",
+      "regulatoryRefs": ["Lei 4.595/1964 (Brazilian Financial System)", "BCB Resolution No. 277", "Lei 9.613/1998 (AML)"]
+    },
+    {
+      "product": "Cash management",
+      "country": "EU",
+      "sensitivity": "standard",
+      "exampleText": "Cash management and liquidity services are offered to eligible counterparties subject to applicable EU regulations. Interest rates are subject to ECB monetary policy and may change without notice. Notional pooling structures may not be available in all EEA jurisdictions.",
+      "regulatoryRefs": ["MiFID II Art. 30", "CRD IV Capital Requirements", "ECB Reserve Requirements Regulation"]
+    },
+    {
+      "product": "Cash management",
+      "country": "US",
+      "sensitivity": "elevated",
+      "exampleText": "Cash management services in the United States are subject to Federal Reserve Regulation D reserve requirements and applicable state banking laws. Account sweeping and notional pooling structures may have tax and regulatory implications. Clients should seek independent tax advice.",
+      "regulatoryRefs": ["Federal Reserve Regulation D", "Dodd-Frank Act Title VI", "FinCEN CDD Rule 31 CFR § 1010.230"]
+    },
+    {
+      "product": "Trade finance",
+      "country": "US",
+      "sensitivity": "elevated",
+      "exampleText": "Trade finance facilities in the United States are subject to US export control regulations. Transactions involving goods, services, or technology subject to EAR or ITAR require appropriate export licences. Transactions with sanctioned persons or jurisdictions are prohibited under OFAC regulations.",
+      "regulatoryRefs": ["Export Administration Regulations (EAR) 15 CFR §730", "OFAC SDN List", "UCC Article 5 (Letters of Credit)", "ISP98 — International Standby Practices"]
+    },
+    {
+      "product": "Trade finance",
+      "country": "EU",
+      "sensitivity": "standard",
+      "exampleText": "Trade finance products are offered subject to ICC Uniform Customs and Practice for Documentary Credits (UCP 600) and applicable EU regulations. Letters of credit and guarantees are subject to credit approval and applicable AML/KYC procedures under AMLD6.",
+      "regulatoryRefs": ["ICC UCP 600", "URDG 758", "EU AMLD6 (Directive 2018/843/EU)", "EU Dual-Use Regulation 2021/821"]
+    },
+    {
+      "product": "Trade finance",
+      "country": "Singapore",
+      "sensitivity": "elevated",
+      "exampleText": "Trade finance services in Singapore are provided by [Entity] in accordance with MAS guidelines on trade finance risk management. All transactions are subject to Singapore Customs regulations and applicable AML/CFT requirements under the MAS Notice.",
+      "regulatoryRefs": ["MAS Notice SFA 04-N02", "Corruption, Drug Trafficking and Other Serious Crimes Act (CDSA)", "Singapore Customs Regulation"]
+    },
+    {
+      "product": "Cards/acquiring",
+      "country": "EU",
+      "sensitivity": "standard",
+      "exampleText": "Card acquiring services are provided subject to the EU Interchange Fee Regulation (IFR). Consumer debit card interchange is capped at 0.2% and credit card at 0.3% per transaction. Merchants must maintain PCI DSS Level 1 certification. Strong Customer Authentication (SCA) applies under PSD2.",
+      "regulatoryRefs": ["EU IFR Regulation 2015/751", "PCI DSS v4.0", "PSD2 SCA Requirements (RTS 2018/389)"]
+    },
+    {
+      "product": "Cards/acquiring",
+      "country": "US",
+      "sensitivity": "elevated",
+      "exampleText": "Card acquiring services in the United States are provided subject to Durbin Amendment interchange caps on debit transactions under the Dodd-Frank Act. Merchants must maintain PCI DSS compliance. Network operating rules of applicable card schemes apply.",
+      "regulatoryRefs": ["Dodd-Frank Act §1075 (Durbin Amendment)", "PCI DSS v4.0", "Federal Reserve Regulation II", "Visa/Mastercard Operating Regulations"]
+    }
+  ]
+}
